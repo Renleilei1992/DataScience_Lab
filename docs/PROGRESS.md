@@ -4,5 +4,12 @@
 - Established project boundaries, roadmap and agent guidance.
 - Added starter SQL lab using a small synthetic database, a fixture test and a React dashboard with a browser-only probability demonstration.
 - Added Cloudflare static assets configuration.
-- Pending: install dependencies, generate lockfile, execute Python and frontend checks, connect Cloudflare, verify deployed site, add licensed Chinook data and learner solution tests.
+- Owner confirmed initial website accessible at https://datascience-lab.ly-studio.workers.dev/.
+
+2026-12-01 — V0.2 visual refresh.
+- Owner selected a light academic editorial style and requested low cognitive load.
+- Added shared flask/chart SVG favicon, blue accent palette, serif headings, responsive layout and original SVG book/chart illustration.
+- Homepage features only the existing SQL lab and probability demonstration, with later tracks clearly labeled. No fabricated progress, extra tasks, search or account controls.
+- Preserved Python/SQL learning code and deployment config.
+- Pending: verify V0.2 build/deployment, generate dependency lockfile, execute Python tests, add licensed Chinook data and learner solution tests.
 - No learner work has been submitted. Website demonstration is not evidence of completion.
