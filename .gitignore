@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+*.sqlite3
+*.db
+.env
+.env.*
+node_modules/
+dist/
+.wrangler/
