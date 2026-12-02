@@ -13,3 +13,8 @@
 - Preserved Python/SQL learning code and deployment config.
 - Pending: verify V0.2 build/deployment, generate dependency lockfile, execute Python tests, add licensed Chinook data and learner solution tests.
 - No learner work has been submitted. Website demonstration is not evidence of completion.
+
+2026-12-02 — V0.3 Lesson 01 integration.
+- Added bilingual environment setup lesson, Windows/macOS instructions, eight steps, local self-reported progress, copyable commands, original VS Code diagram, simulated terminal and score experiment.
+- Added Lessons navigation and homepage entry; preserved LAB-001 and existing probability experiment. Lesson defaults to Chinese at owner's request; workspace navigation remains English.
+- No real Python execution, no authentic installer screenshots, no learner completion evidence. Browser/build and Cloudflare deployment not yet verified.
