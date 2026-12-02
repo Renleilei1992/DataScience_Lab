@@ -23,3 +23,6 @@ npm run dev
 ```
 
 The website is a presentation layer, not a replacement for Python or SQL practice. Learning solutions are intentionally left unfinished. No personal student data should be committed.
+
+## Upcoming lesson
+Lesson 01 will guide beginners through Python, Git and VS Code installation on Windows and macOS, with bilingual instructions and interactive practice.
