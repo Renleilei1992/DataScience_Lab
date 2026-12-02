@@ -11,4 +11,4 @@
 | M6 | Optional ML engineering, model serving | Planned |
 | M7 | Interview practice | Planned |
 
-Start with LAB-001; adapt pace to learner's demonstrated ability. No fixed calendar or mandatory specialization.
+Start with Lesson 01 (Python, Git and VS Code setup), then continue to LAB-001; adapt pace to learner's demonstrated ability. No fixed calendar or mandatory specialization.
